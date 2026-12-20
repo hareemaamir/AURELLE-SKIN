@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anti-aging | Aurelle Skin</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--charcoal:#343B34;--ivory:#F5F0E8;--beige:#DED3C4;--taupe:#C6B69F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--charcoal);font:16px/1.6 Lato,Arial,sans-serif}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.25}
+a{color:var(--charcoal)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--taupe)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:16px;padding-bottom:16px}
+header svg{height:40px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:16px}
+nav a{text-decoration:none}
+nav a.active{font-weight:700;text-decoration:underline;text-decoration-color:var(--taupe);text-decoration-thickness:3px;text-underline-offset:6px}
+.hero{background:var(--beige);padding:40px 0}
+.hero p{max-width:60ch;margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding-top:24px}
+.jump a{background:var(--taupe);padding:8px 16px;border-radius:6px;text-decoration:none}
+section{padding-top:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.card{background:#fff;padding:16px;border-radius:8px}
+.img{position:relative;aspect-ratio:4/3;background:#fff;border-radius:8px;margin-bottom:16px;overflow:hidden}
+.img img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;display:block}
+.tag{display:inline-block;background:var(--taupe);padding:0 8px;border-radius:6px;font-size:14px}
+.btn{display:inline-block;background:var(--charcoal);color:var(--ivory);font-weight:700;padding:8px 16px;border-radius:6px;text-decoration:none}
+.note{background:var(--beige);padding:24px;border-radius:8px}
+footer{margin-top:40px;background:var(--charcoal);color:var(--ivory);padding:24px 0;font-size:14px}
+footer a{color:var(--ivory)}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+<a href="index.html">
+<svg viewBox="0 0 200 48" role="img" aria-label="Aurelle Skin logo">
+<circle cx="24" cy="24" r="20" fill="#343B34"/>
+<path d="M24 9 C32 19 34 25 34 28 A10 10 0 0 1 14 28 C14 25 16 19 24 9Z" fill="#F5F0E8"/>
+<path d="M19 29 A5 5 0 0 0 24 34" stroke="#C6B69F" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="52" y="30" font-family="Playfair Display, Georgia, serif" font-size="22" font-weight="600" fill="#343B34">Aurelle Skin</text>
+</svg></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About us</a>
+<a href="anti-aging.html" class="active">Anti-aging</a>
+<a href="skintype.html">Skin type</a>
+<a href="anti-acne.html">Anti-acne</a>
+<a href="sunscreen.html">Sunscreens</a>
+<a href="reviews.html">Reviews</a>
+
+</nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<h1>Anti-aging</h1>
+<p>Products that support smoother, firmer-looking skin. Choose a category below.</p>
+</div></div>
+
+<div class="wrap">
+<div class="jump">
+<a href="#eye-creams">Eye creams</a>
+<a href="#moisturizers">Moisturizers</a>
+<a href="#recommendation">Recommendation</a>
+<a href="#serums">Serums</a>
+</div>
+
+<section id="eye-creams">
+<h2>Eye creams</h2>
+<p>Light creams for the delicate skin around the eyes.</p>
+<div class="grid">
+<div class="card"><div class="img"><img src="images/eye-cream-1.jpg" alt="Eye cream 1"></div><h3>Eye cream 1</h3><span class="tag">All skin</span><p>A light cream that helps hydrate the skin around the eyes. Dab gently morning and night.</p></div>
+<div class="card"><div class="img"><img src="images/eye-cream-2.jpg" alt="Eye cream 2"></div><h3>Eye cream 2</h3><span class="tag">Sensitive</span><p>A gentle formula for delicate eyes that helps skin look smoother and more refreshed.</p>
+</div>
+</section>
+
+<section id="moisturizers">
+<h2>Moisturizers</h2>
+<p>Daily hydration to keep skin soft and plump.</p>
+<div class="grid">
+<div class="card"><div class="img"><img src="images/moisturizer-1.jpg" alt="Moisturizer 1"></div><h3>Moisturizer 1</h3><span class="tag">Dry</span><p>A rich cream that locks in moisture and helps skin feel soft and supple.</p></div>
+<div class="card"><div class="img"><img src="images/moisturizer-2.jpg" alt="Moisturizer 2"></div><h3>Moisturizer 2</h3><span class="tag">Combination</span><p>A lightweight moisturizer that hydrates without a greasy feel. Suitable for daily use.</p>
+</div>
+</section>
+
+<section id="recommendation">
+<h2>Recommendation</h2>
+<div class="note">
+<p>New to anti-aging care? Start with a gentle moisturizer, then add one serum. Add an eye cream last. Introduce one product at a time and patch-test first.</p>
+<a class="btn" href="skin-type.html">Find your skin type</a>
+</div>
+</section>
+
+<section id="serums">
+<h2>Serums</h2>
+<p>Concentrated formulas applied before moisturizer.</p>
+<div class="grid">
+<div class="card"><div class="img"><img src="images/serum-1.jpg" alt="Serum 1"></div><h3>Serum 1</h3><span class="tag">All skin</span><p>A lightweight serum that helps improve the look of fine lines. Apply before moisturizer.</p></div>
+<div class="card"><div class="img"><img src="images/serum-2.jpg" alt="Serum 2"></div><h3>Serum 2</h3><span class="tag">Oily</span><p>A fast-absorbing serum that supports firmer-looking, even-toned skin.</p>
+</div>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap">
+<p>Aurelle Skin | <a href="contact.html">Contact us</a> | email@aurelle.example</p>
+<p>&copy; Aurelle Skin. All rights reserved.</p>
+</div></footer>
+
+</body>
+</html>

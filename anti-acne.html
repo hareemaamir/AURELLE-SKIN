@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anti-acne | Aurelle Skin</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--charcoal:#343B34;--ivory:#F5F0E8;--beige:#DED3C4;--taupe:#C6B69F}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ivory);color:var(--charcoal);font:16px/1.6 Lato,Arial,sans-serif}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.25}
+a{color:var(--charcoal)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{border-bottom:1px solid var(--taupe)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:16px;padding-bottom:16px}
+header svg{height:40px;display:block}
+nav{display:flex;flex-wrap:wrap;gap:16px}
+nav a{text-decoration:none}
+nav a.active{font-weight:700;text-decoration:underline;text-decoration-color:var(--taupe);text-decoration-thickness:3px;text-underline-offset:6px}
+.hero{background:var(--beige);padding:40px 0}
+.hero p{max-width:60ch;margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding-top:24px}
+.jump a{background:var(--taupe);padding:8px 16px;border-radius:6px;text-decoration:none}
+section{padding-top:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.card{background:#fff;padding:16px;border-radius:8px}
+.img{position:relative;aspect-ratio:4/3;background:#fff;border-radius:8px;margin-bottom:16px;overflow:hidden}
+.img img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:contain;display:block}
+.tag{display:inline-block;background:var(--taupe);padding:0 8px;border-radius:6px;font-size:14px}
+footer{margin-top:40px;background:var(--charcoal);color:var(--ivory);padding:24px 0;font-size:14px}
+footer a{color:var(--ivory)}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+<a href="index.html">
+<svg viewBox="0 0 200 48" role="img" aria-label="Aurelle Skin logo">
+<circle cx="24" cy="24" r="20" fill="#343B34"/>
+<path d="M24 9 C32 19 34 25 34 28 A10 10 0 0 1 14 28 C14 25 16 19 24 9Z" fill="#F5F0E8"/>
+<path d="M19 29 A5 5 0 0 0 24 34" stroke="#C6B69F" stroke-width="2" fill="none" stroke-linecap="round"/>
+<text x="52" y="30" font-family="Playfair Display, Georgia, serif" font-size="22" font-weight="600" fill="#343B34">Aurelle Skin</text>
+</svg></a>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About us</a>
+<a href="anti-aging.html">Anti-aging</a>
+<a href="skin-type.html">Skin type</a>
+<a href="anti-acne.html" class="active">Anti-acne</a>
+<a href="sunscreen.html">Sunscreens</a>
+<a href="reviews.html">Reviews</a>
+</nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<h1>Anti-acne</h1>
+<p>Gentle products for breakouts and blemish-prone skin. If acne is severe or painful, see a dermatologist.</p>
+</div></div>
+
+<div class="wrap">
+<div class="jump">
+<a href="#serums">Serums</a>
+<a href="#creams">Creams</a>
+</div>
+
+<section id="serums">
+<h2>Serums</h2>
+<p>Targeted formulas to calm breakouts and clear pores.</p>
+<div class="grid">
+<div class="card"><div class="img"><img src="images/acne-serum-1.jpg" alt="Acne serum 1"></div><h3>Acne serum 1</h3><span class="tag">Oily</span><p>A lightweight serum that helps clear pores and reduce the look of blemishes.</p><a href="contact.html">Enquire</a></div>
+<div class="card"><div class="img"><img src="images/acne-serum-2.jpg" alt="Acne serum 2"></div><h3>Acne serum 2</h3><span class="tag">Combination</span><p>A gentle serum that helps calm breakouts without over-drying. Use once a day.</p></section>
+
+<section id="creams">
+<h2>Creams</h2>
+<p>Light creams that treat spots without over-drying.</p>
+<div class="grid">
+<div class="card"><div class="img"><img src="images/acne-cream-1.jpg" alt="Acne cream 1"></div><h3>Acne cream 1</h3><span class="tag">All skin</span><p>A light cream that helps treat spots and keeps skin balanced. Apply after cleansing.</p><a href="contact.html">Enquire</a></div>
+<div class="card"><div class="img"><img src="images/acne-cream-2.jpg" alt="Acne cream 2"></div><h3>Acne cream 2</h3><span class="tag">Sensitive</span><p>A soothing cream made for blemish-prone, sensitive skin. Patch-test first.</p></div>
+</div>
+</section>
+</div>
+</main>
+
+<footer><div class="wrap">
+<p>Aurelle Skin | <a href="contact.html">Contact us</a> | email@aurelle.example</p>
+<p>&copy; Aurelle Skin. All rights reserved.</p>
+</div></footer>
+
+</body>
+</html>
